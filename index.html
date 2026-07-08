@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarePulse | Premium Clinic Management & Appointment Scheduler</title>
+  <meta name="description" content="Book expert doctors, track your appointments, and experience premium clinic care with CarePulse's state-of-the-art management system.">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="app-header">
+    <div class="header-container">
+      <a href="#" class="brand-logo" id="nav-brand">
+        <div class="logo-icon">
+          <i data-lucide="activity"></i>
+        </div>
+        <span class="logo-text">Care<span>Pulse</span></span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="desktop-nav">
+        <a href="#home" class="nav-link active" data-target="home-section">Home</a>
+        <a href="#doctors" class="nav-link" data-target="doctors-section">Our Doctors</a>
+        <a href="#book" class="nav-link" data-target="booking-section">Book Appointment</a>
+        <a href="#dashboard" class="nav-link" data-target="patient-dashboard-section">Patient Portal</a>
+        <a href="#staff" class="nav-link staff-link" data-target="staff-portal-section">
+          <i data-lucide="shield-check" class="nav-icon"></i> Staff Portal
+        </a>
+      </nav>
+
+      <!-- Utility Actions -->
+      <div class="header-actions">
+        <button id="theme-toggle" class="btn-icon" aria-label="Toggle Theme">
+          <i data-lucide="moon" class="theme-icon-dark"></i>
+          <i data-lucide="sun" class="theme-icon-light"></i>
+        </button>
+        <a href="#book" class="btn btn-primary btn-header-book" data-target="booking-section">Book Now</a>
+        <button id="menu-toggle" class="btn-icon mobile-menu-btn" aria-label="Toggle Menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Dropdown -->
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="#home" class="mobile-nav-link active" data-target="home-section">Home</a>
+      <a href="#doctors" class="mobile-nav-link" data-target="doctors-section">Our Doctors</a>
+      <a href="#book" class="mobile-nav-link" data-target="booking-section">Book Appointment</a>
+      <a href="#dashboard" class="mobile-nav-link" data-target="patient-dashboard-section">Patient Portal</a>
+      <a href="#staff" class="mobile-nav-link staff-link" data-target="staff-portal-section">Staff Portal</a>
+      <a href="#book" class="btn btn-primary" style="margin-top: 1rem; width: 100%; text-align: center;" data-target="booking-section">Book Now</a>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="main-content">
+
+    <!-- HOME SECTION -->
+    <section id="home-section" class="app-section active">
+      <!-- Hero Grid -->
+      <div class="hero-section container">
+        <div class="hero-content">
+          <div class="badge">
+            <i data-lucide="sparkles" class="badge-icon"></i> Caring for Your Health Since 2012
+          </div>
+          <h1>Exceptional Care <br><span class="gradient-text">Close to You</span></h1>
+          <p class="hero-lead">CarePulse delivers premium clinical expertise backed by state-of-the-art tech. Schedule appointments in real-time, view expert doctors, and manage health records effortlessly.</p>
+          <div class="hero-ctas">
+            <button class="btn btn-primary btn-lg trigger-booking-nav" data-target="booking-section">
+              Book Appointment <i data-lucide="arrow-right" class="btn-icon-right"></i>
+            </button>
+            <button class="btn btn-secondary btn-lg scroll-to-doctors" data-target="doctors-section">
+              Meet Our Specialists
+            </button>
+          </div>
+          <!-- Quick Stats Row -->
+          <div class="hero-stats">
+            <div class="stat-card">
+              <span class="stat-number">15+</span>
+              <span class="stat-label">Senior Specialists</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">99.2%</span>
+              <span class="stat-label">Patient Satisfaction</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">24/7</span>
+              <span class="stat-label">Emergency Desk</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card-floating card-floating-1">
+            <div class="floating-icon icon-success">
+              <i data-lucide="check-circle-2"></i>
+            </div>
+            <div class="floating-text">
+              <h4>Booking Approved</h4>
+              <p>Dr. Bennett • Tomorrow 10 AM</p>
+            </div>
+          </div>
+          <div class="hero-card-floating card-floating-2">
+            <div class="floating-icon icon-warning">
+              <i data-lucide="clock"></i>
+            </div>
+            <div class="floating-text">
+              <h4>Average Wait Time</h4>
+              <p>Under 8 minutes</p>
+            </div>
+          </div>
+          <div class="hero-image-wrapper">
+            <div class="hero-glow-back"></div>
+            <!-- Interactive pure CSS clinical card illustration -->
+            <div class="clinic-badge-art">
+              <div class="pulse-ring"></div>
+              <i data-lucide="heart-pulse"></i>
+            </div>
+            <div class="abstract-graphic"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Department Specialties -->
+      <div class="specialties-section">
+        <div class="container">
+          <div class="section-header text-center">
+            <h2>Our Core <span class="gradient-text">Specialties</span></h2>
+            <p>We host top-tier clinicians across leading healthcare verticals to treat your loved ones.</p>
+          </div>
+          <div class="specialties-grid">
+            <div class="specialty-card" data-specialty="Cardiology">
+              <div class="specialty-icon cardio"><i data-lucide="heart"></i></div>
+              <h3>Cardiology</h3>
+              <p>Advanced cardiovascular health, arrhythmia management, and preventive heart screenings.</p>
+              <span class="specialty-link">Browse Doctors <i data-lucide="chevron-right"></i></span>
+            </div>
+            <div class="specialty-card" data-specialty="Pediatrics">
+              <div class="specialty-icon peds"><i data-lucide="baby"></i></div>
+              <h3>Pediatrics</h3>
+              <p>Comprehensive pediatric care, developmental milestones tracking, and immunization plans.</p>
+              <span class="specialty-link">Browse Doctors <i data-lucide="chevron-right"></i></span>
+            </div>
+            <div class="specialty-card" data-specialty="Dermatology">
+              <div class="specialty-icon skin"><i data-lucide="smile"></i></div>
+              <h3>Dermatology</h3>
+              <p>Treatment of chronic skin diseases, cosmetic therapies, acne controls, and cancer screenings.</p>
+              <span class="specialty-link">Browse Doctors <i data-lucide="chevron-right"></i></span>
+            </div>
+            <div class="specialty-card" data-specialty="Neurology">
+              <div class="specialty-icon neuro"><i data-lucide="brain"></i></div>
+              <h3>Neurology</h3>
+              <p>Neurological diagnosis, headache therapies, sleep disorders, and nervous system health.</p>
+              <span class="specialty-link">Browse Doctors <i data-lucide="chevron-right"></i></span>
+            </div>
+            <div class="specialty-card" data-specialty="Orthopedics">
+              <div class="specialty-icon ortho"><i data-lucide="accessibility"></i></div>
+              <h3>Orthopedics</h3>
+              <p>Joint replacements, bone fracture healing, sports injury rehab, and spine corrections.</p>
+              <span class="specialty-link">Browse Doctors <i data-lucide="chevron-right"></i></span>
+            </div>
+            <div class="specialty-card" data-specialty="General Medicine">
+              <div class="specialty-icon general"><i data-lucide="stethoscope"></i></div>
+              <h3>General Medicine</h3>
+              <p>Annual health checkups, chronic disease management, flu shots, and overall wellness.</p>
+              <span class="specialty-link">Browse Doctors <i data-lucide="chevron-right"></i></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Booking Action -->
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-content">
+            <h2>Need immediate medical attention?</h2>
+            <p>Book an online slot within minutes or dial our 24/7 hotline directly for immediate dispatch.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="tel:+15550199" class="btn btn-light"><i data-lucide="phone" class="btn-icon-left"></i> Call (555) 0199</a>
+            <button class="btn btn-primary trigger-booking-nav" data-target="booking-section">Book Now Online</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOCTORS SECTION -->
+    <section id="doctors-section" class="app-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Meet Our <span class="gradient-text">Medical Experts</span></h2>
+          <p>Filter by specialty or search by name to discover top-rated medical practitioners.</p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="filter-wrapper">
+          <div class="search-box">
+            <i data-lucide="search" class="search-icon"></i>
+            <input type="text" id="doctor-search" placeholder="Search doctors by name or credential...">
+          </div>
+          <div class="filter-dropdowns">
+            <div class="select-wrapper">
+              <select id="specialty-filter">
+                <option value="all">All Specialties</option>
+                <option value="Cardiology">Cardiology</option>
+                <option value="Pediatrics">Pediatrics</option>
+                <option value="Dermatology">Dermatology</option>
+                <option value="Neurology">Neurology</option>
+                <option value="Orthopedics">Orthopedics</option>
+                <option value="General Medicine">General Medicine</option>
+              </select>
+              <i data-lucide="chevron-down" class="select-chevron"></i>
+            </div>
+            <div class="select-wrapper">
+              <select id="sort-filter">
+                <option value="name">Sort by Name</option>
+                <option value="rating">Sort by Rating</option>
+                <option value="experience">Sort by Experience</option>
+                <option value="fee-low">Fee: Low to High</option>
+              </select>
+              <i data-lucide="chevron-down" class="select-chevron"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctors Grid -->
+        <div class="doctors-grid" id="doctors-container">
+          <!-- Dynamic injection from app.js -->
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING SECTION -->
+    <section id="booking-section" class="app-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2>Schedule Your <span class="gradient-text">Consultation</span></h2>
+          <p>Select your expert, pick an available date, and lock in your consultation slot instantly.</p>
+        </div>
+
+        <div class="booking-grid">
+          <!-- Left Panel: Selected Doctor Info -->
+          <div class="booking-sidebar" id="booking-sidebar">
+            <div class="sidebar-empty-state">
+              <i data-lucide="stethoscope" class="pulse-icon"></i>
+              <h3>Choose a Doctor First</h3>
+              <p>Browse our specialists and pick one to begin scheduling your personalized consultation.</p>
+              <button class="btn btn-secondary trigger-nav" data-target="doctors-section">View All Doctors</button>
+            </div>
+            <div class="sidebar-doctor-detail hide" id="booking-doctor-info">
+              <!-- Dynamically populated doctor details -->
+            </div>
+          </div>
+
+          <!-- Right Panel: Scheduling Form -->
+          <div class="booking-main">
+            <form id="booking-form" class="booking-wizard">
+              <input type="hidden" id="selected-doctor-id" required>
+
+              <!-- Step 1: Select Date & Time -->
+              <div class="wizard-step" id="step-datetime">
+                <div class="step-title">
+                  <div class="step-badge">1</div>
+                  <h3>Select Date & Available Slot</h3>
+                </div>
+
+                <div class="datetime-controls">
+                  <div class="datepicker-container">
+                    <label for="booking-date" class="input-label">Appointment Date</label>
+                    <div class="input-with-icon">
+                      <i data-lucide="calendar" class="input-icon"></i>
+                      <input type="date" id="booking-date" required>
+                    </div>
+                    <span class="input-hint">Select a day (Monday to Saturday)</span>
+                  </div>
+                </div>
+
+                <!-- Slot Selector -->
+                <div class="slots-container">
+                  <label class="input-label">Available Slots for Selected Date</label>
+                  <div id="slots-grid" class="slots-grid">
+                    <!-- Loaded dynamically via app.js -->
+                    <p class="select-date-message">Please select a date first to check doctor availability.</p>
+                  </div>
+                  <input type="hidden" id="selected-time-slot" required>
+                </div>
+              </div>
+
+              <!-- Step 2: Patient Info -->
+              <div class="wizard-step disabled" id="step-patient-info">
+                <div class="step-title">
+                  <div class="step-badge">2</div>
+                  <h3>Patient Information</h3>
+                </div>
+
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="patient-name" class="input-label">Full Name</label>
+                    <input type="text" id="patient-name" class="form-control" placeholder="John Doe" required disabled>
+                  </div>
+                  <div class="form-group">
+                    <label for="patient-email" class="input-label">Email Address</label>
+                    <input type="email" id="patient-email" class="form-control" placeholder="john@example.com" required disabled>
+                  </div>
+                  <div class="form-group">
+                    <label for="patient-phone" class="input-label">Phone Number</label>
+                    <input type="tel" id="patient-phone" class="form-control" placeholder="(555) 123-4567" required disabled>
+                  </div>
+                  <div class="form-group">
+                    <label for="patient-gender" class="input-label">Gender</label>
+                    <div class="select-wrapper">
+                      <select id="patient-gender" class="form-control" required disabled>
+                        <option value="">Select Gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other / Prefer not to say</option>
+                      </select>
+                      <i data-lucide="chevron-down" class="select-chevron"></i>
+                    </div>
+                  </div>
+                  <div class="form-group col-span-2">
+                    <label for="patient-complaint" class="input-label">Reason for Visit / Main Symptoms</label>
+                    <textarea id="patient-complaint" rows="3" class="form-control" placeholder="Briefly describe what symptoms you are experiencing..." required disabled></textarea>
+                  </div>
+                </div>
+
+                <div class="form-actions">
+                  <button type="button" class="btn btn-secondary" id="reset-booking-btn">Reset Form</button>
+                  <button type="submit" class="btn btn-primary" id="submit-booking-btn" disabled>
+                    Confirm Booking <i data-lucide="check" class="btn-icon-right"></i>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PATIENT DASHBOARD SECTION -->
+    <section id="patient-dashboard-section" class="app-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Patient <span class="gradient-text">Control Center</span></h2>
+          <p>Access your medical appointments, cancel future bookings, or review records instantly.</p>
+        </div>
+
+        <div class="patient-grid">
+          <!-- Left side: Patient Profile Snapshot -->
+          <div class="patient-sidebar">
+            <div class="patient-profile-card">
+              <div class="avatar-large" id="patient-avatar-letter">JD</div>
+              <h3 id="patient-profile-name">Patient Portal</h3>
+              <p id="patient-profile-email">Synchronized in local browser session</p>
+              <div class="patient-stats">
+                <div class="p-stat">
+                  <span id="patient-stat-upcoming">0</span>
+                  <p>Active Bookings</p>
+                </div>
+                <div class="p-stat">
+                  <span id="patient-stat-completed">0</span>
+                  <p>Completed Visits</p>
+                </div>
+              </div>
+              <div class="profile-info-list">
+                <div class="info-item">
+                  <i data-lucide="phone"></i>
+                  <span id="patient-info-phone">No booking recorded yet</span>
+                </div>
+                <div class="info-item">
+                  <i data-lucide="user"></i>
+                  <span id="patient-info-gender">Not set</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right side: Appointments -->
+          <div class="patient-main">
+            <div class="dashboard-card">
+              <div class="card-header">
+                <h3><i data-lucide="calendar-days" class="header-icon"></i> Scheduled Appointments</h3>
+              </div>
+              <div class="appointments-list" id="patient-appointments-container">
+                <!-- Loaded dynamically -->
+                <div class="empty-dashboard-state">
+                  <i data-lucide="calendar-x" class="empty-icon"></i>
+                  <h4>No Appointments Found</h4>
+                  <p>You haven't scheduled any medical consultations yet. Head to the booking wizard to start.</p>
+                  <button class="btn btn-primary trigger-nav" data-target="booking-section">Book Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAFF PORTAL SECTION -->
+    <section id="staff-portal-section" class="app-section">
+      <div class="container">
+        <div class="section-header flex-header">
+          <div>
+            <h2>Staff & Clinician <span class="gradient-text">Dashboard</span></h2>
+            <p>Access clinic analytical dashboards, approve waiting lists, and view appointments.</p>
+          </div>
+          <button class="btn btn-secondary btn-icon-text" id="btn-mock-appointments">
+            <i data-lucide="refresh-cw"></i> Populate Mock Bookings
+          </button>
+        </div>
+
+        <!-- Statistics Aggregators -->
+        <div class="staff-stats-grid">
+          <div class="stat-widget">
+            <div class="widget-icon primary"><i data-lucide="users"></i></div>
+            <div class="widget-data">
+              <h3 id="admin-stat-patients">0</h3>
+              <p>Total Registered Patients</p>
+            </div>
+          </div>
+          <div class="stat-widget">
+            <div class="widget-icon success"><i data-lucide="check-square"></i></div>
+            <div class="widget-data">
+              <h3 id="admin-stat-bookings">0</h3>
+              <p>Total Appointments</p>
+            </div>
+          </div>
+          <div class="stat-widget">
+            <div class="widget-icon warning"><i data-lucide="clock"></i></div>
+            <div class="widget-data">
+              <h3 id="admin-stat-pending">0</h3>
+              <p>Pending Review</p>
+            </div>
+          </div>
+          <div class="stat-widget">
+            <div class="widget-icon danger"><i data-lucide="dollar-sign"></i></div>
+            <div class="widget-data">
+              <h3 id="admin-stat-revenue">$0</h3>
+              <p>Total Projected Revenue</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="staff-dashboard-layout">
+          <!-- Main Appointment List -->
+          <div class="staff-card appointments-card">
+            <div class="card-header flex-header">
+              <h3><i data-lucide="list-todo" class="header-icon"></i> Master Scheduler Queue</h3>
+              <div class="queue-filters">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="Pending">Pending</button>
+                <button class="filter-tab" data-filter="Confirmed">Confirmed</button>
+                <button class="filter-tab" data-filter="Completed">Completed</button>
+              </div>
+            </div>
+            <div class="table-container">
+              <table class="staff-table">
+                <thead>
+                  <tr>
+                    <th>Patient Name</th>
+                    <th>Selected Doctor</th>
+                    <th>Date & Time</th>
+                    <th>Reason</th>
+                    <th>Status</th>
+                    <th style="text-align: right;">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-appointments-queue">
+                  <!-- Loaded dynamically -->
+                  <tr>
+                    <td colspan="6" style="text-align: center; padding: 3rem; color: var(--text-secondary);">
+                      <i data-lucide="clipboard-list" style="width: 48px; height: 48px; stroke-width: 1; margin-bottom: 1rem; color: var(--border-color);"></i>
+                      <p>Queue is empty. Book a patient slot or populate mock bookings to inspect operations.</p>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Doctor Status Sidebar -->
+          <div class="staff-card doctor-roster-card">
+            <div class="card-header">
+              <h3><i data-lucide="user-cog" class="header-icon"></i> Doctor Roster Availability</h3>
+            </div>
+            <div class="doctor-status-list" id="admin-doctor-roster">
+              <!-- Populated dynamically via app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- DOCTOR DETAILS MODAL -->
+  <div id="doctor-modal" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close-btn" id="close-doctor-modal"><i data-lucide="x"></i></button>
+      <div id="modal-content-container">
+        <!-- Injected dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#" class="brand-logo">
+          <div class="logo-icon"><i data-lucide="activity"></i></div>
+          <span class="logo-text">Care<span>Pulse</span></span>
+        </a>
+        <p>Providing premium health infrastructure and online consultations since 2012.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#doctors" class="trigger-nav" data-target="doctors-section">Our Specialists</a></li>
+            <li><a href="#book" class="trigger-nav" data-target="booking-section">Book Consultation</a></li>
+            <li><a href="#dashboard" class="trigger-nav" data-target="patient-dashboard-section">Patient Portal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Staff Admin</h4>
+          <ul>
+            <li><a href="#staff" class="trigger-nav" data-target="staff-portal-section">Staff Dashboard</a></li>
+            <li><a href="#" class="trigger-reset-app">Clear Storage Cache</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CarePulse Inc. Built using vanilla CSS and JavaScript core. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
